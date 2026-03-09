@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=devaice-"width,initial-scade= device-width,1.0>
+<meta namne="description" content="الموقع جذاب ">
+<meta name="keyword" content="مريح , جذاب , استجمام ">
+<meta name="author" content="Aya obeidat"> 
+    <title>لوفينق هومز | الأسئلة الشائعة</title>
+        <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1>🐾 لوفينق هومز</h1>
+            <p>فندق ومنتجع للكلاب الفاخر - هونج كونج</p>
+        </div>
+        <a href="index.html">الرئيسية</a>
+        <a href="packages.html">البكيجات</a>
+        <a href="about.html">من نحن </a>
+        <a href="booking.html">احجز الان</a>
+            
+            
+    </header>
+
+    <main>
+        <h1>الأسئلة الشائعة</h1>
+        <p>نقدم لك إجابات عن أكثر الأسئلة التي تهمك حول فندق لوفينق هومز للكلاب. اضغط على علامة <strong>+</strong> لعرض الإجابة وعلامة <strong>-</strong> لإخفائها.</p>
+        
+        <hr>
+
+        <!-- السؤال 1 -->
+        <div>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <h2>ما هي ساعات العمل في الفندق؟</h2>
+                <button onclick="showAnswer(1)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➕</button>
+                <button onclick="hideAnswer(1)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➖</button>
+            </div>
+            <div id="answer1" style="display: none; background-color: #f5f5f5; padding: 20px; margin: 10px 0; border-radius: 5px;">
+                <p>نعمل على مدار ٢٤ ساعة طوال أيام الأسبوع. أوقات الاستقبال الرسمية من ٨ صباحاً حتى ٨ مساءً، لكن فريق الرعاية متواجد على مدار الساعة لرعاية كلابكم الأعزاء.</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- السؤال 2 -->
+        <div>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <h2>هل توفرون خدمة النقل من وإلى الفندق؟</h2>
+                <button onclick="showAnswer(2)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➕</button>
+                <button onclick="hideAnswer(2)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➖</button>
+            </div>
+            <div id="answer2" style="display: none; background-color: #f5f5f5; padding: 20px; margin: 10px 0; border-radius: 5px;">
+                <p>نعم، نوفر خدمة التوصيل المجاني "من وإلى الفندق" ضمن منطقة هونج كونج. للمناطق البعيدة قد تطبق رسوم إضافية بسيطة. يرجى الاتصال بنا لترتيب موعد التوصيل.</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- السؤال 3 -->
+        <div>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <h2>كيف أطمئن على كلبي أثناء إقامته؟</h2>
+                <button onclick="showAnswer(3)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➕</button>
+                <button onclick="hideAnswer(3)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➖</button>
+            </div>
+            <div id="answer3" style="display: none; background-color: #f5f5f5; padding: 20px; margin: 10px 0; border-radius: 5px;">
+                <p>نوفر عدة طرق للاطمئنان:</p>
+                <ul>
+                    <li>تحديثات يومية مع صور وفيديوهات لكلبك</li>
+                    <li>كاميرات مراقبة مباشرة يمكنك الوصول إليها (للحزم المميزة)</li>
+                    <li>تقرير يومي مفصل عن نشاط كلبك ووجباته</li>
+                    <li>إمكانية الاتصال بفريق الرعاية في أي وقت</li>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- السؤال 4 -->
+        <div>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <h2>ما هي متطلبات التطعيمات لقبول كلبي؟</h2>
+                <button onclick="showAnswer(4)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➕</button>
+                <button onclick="hideAnswer(4)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➖</button>
+            </div>
+            <div id="answer4" style="display: none; background-color: #f5f5f5; padding: 20px; margin: 10px 0; border-radius: 5px;">
+                <p>نشترط أن تكون تطعيمات الكلب محدثة، خاصة:</p>
+                <ul>
+                    <li>تطعيم السعار (داء الكلب)</li>
+                    <li>تطعيم النباح (البردايتيلا)</li>
+                    <li>تطعيم السل (الديستمبر)</li>
+                    <li>تطعيم البارفو</li>
+                </ul>
+                <p>يرجى إرسال شهادة التطعيمات قبل الحجز أو إحضارها عند الوصول.</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- السؤال 5 -->
+        <div>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <h2>هل تقبلون الكلاب من جميع الأحجام والسلالات؟</h2>
+                <button onclick="showAnswer(5)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➕</button>
+                <button onclick="hideAnswer(5)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➖</button>
+            </div>
+            <div id="answer5" style="display: none; background-color: #f5f5f5; padding: 20px; margin: 10px 0; border-radius: 5px;">
+                <p>نعم، نرحب بجميع السلالات والأحجام. لدينا مرافق مخصصة للكلاب الصغيرة والكبيرة، ونقوم بتقسيم الأنشطة حسب الحجم والطبع لضمان راحة الجميع. كما نوفر رعاية خاصة للكلاب ذات الاحتياجات الخاصة.</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- السؤال 6 -->
+        <div>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <h2>ماذا عن الوجبات الغذائية؟ هل نوفر طعاماً خاصاً؟</h2>
+                <button onclick="showAnswer(6)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➕</button>
+                <button onclick="hideAnswer(6)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➖</button>
+            </div>
+            <div id="answer6" style="display: none; background-color: #f5f5f5; padding: 20px; margin: 10px 0; border-radius: 5px;">
+                <p>نوفر وجبات طازجة محضرة تحت إشراف أطبائنا البيطريين. يمكنكم:</p>
+                <ul>
+                    <li>إحضار طعام كلبكم المعتاد (بدون رسوم إضافية)</li>
+                    <li>اختيار وجباتنا الصحية (بأسعار تنافسية)</li>
+                    <li>طلب وجبات خاصة للحالات المرضية أو الحساسية</li>
+                </ul>
+                <p>نراعي جميع الاحتياجات الغذائية الخاصة.</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- السؤال 7 -->
+        <div>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <h2>كيف تتم عملية الحجز؟</h2>
+                <button onclick="showAnswer(7)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➕</button>
+                <button onclick="hideAnswer(7)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➖</button>
+            </div>
+            <div id="answer7" style="display: none; background-color: #f5f5f5; padding: 20px; margin: 10px 0; border-radius: 5px;">
+                <p>يمكنك الحجز بسهولة من خلال:</p>
+                <ol>
+                    <li>الموقع الإلكتروني: تعبئة نموذج الحجز المباشر</li>
+                    <li>الاتصال الهاتفي: +852 2345 6789</li>
+                    <li>البريد الإلكتروني: booking@lovinghomes.hk</li>
+                    <li>زيارة الفندق: يمكنك القدوم لمعاينة المرافق والحجز شخصياً</li>
+                </ol>
+                <p>ننصح بالحجز المبكر خاصة في المواسم والعطلات.</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- السؤال 8 -->
+        <div>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <h2>هل يوجد رعاية بيطرية على مدار الساعة؟</h2>
+                <button onclick="showAnswer(8)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➕</button>
+                <button onclick="hideAnswer(8)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➖</button>
+            </div>
+            <div id="answer8" style="display: none; background-color: #f5f5f5; padding: 20px; margin: 10px 0; border-radius: 5px;">
+                <p>نعم، لدينا عيادة بيطرية داخل الفندق تعمل ٢٤ ساعة. فريقنا البيطري متواجد باستمرار للتعامل مع أي حالات طارئة. كما نتعاون مع مستشفيات بيطرية كبرى في هونج كونج للحالات التي تحتاج رعاية متقدمة.</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- السؤال 9 -->
+        <div>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <h2>ما هي سياسة الإلغاء واسترداد المبالغ؟</h2>
+                <button onclick="showAnswer(9)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➕</button>
+                <button onclick="hideAnswer(9)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➖</button>
+            </div>
+            <div id="answer9" style="display: none; background-color: #f5f5f5; padding: 20px; margin: 10px 0; border-radius: 5px;">
+                <ul>
+                    <li><strong>الإلغاء قبل ٧ أيام:</strong> استرداد كامل المبلغ</li>
+                    <li><strong>الإلغاء قبل ٣-٧ أيام:</strong> استرداد ٥٠٪</li>
+                    <li><strong>الإلغاء قبل أقل من ٣ أيام:</strong> لا استرداد</li>
+                    <li><strong>في الحالات الطارئة (مرض مفاجئ):</strong> نتعامل بمرونة مع تقديم تقرير بيطري</li>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- السؤال 10 -->
+        <div>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <h2>هل يمكنني زيارة كلبي أثناء إقامته؟</h2>
+                <button onclick="showAnswer(10)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➕</button>
+                <button onclick="hideAnswer(10)" style="font-size: 24px; width: 40px; height: 40px; cursor: pointer;">➖</button>
+            </div>
+            <div id="answer10" style="display: none; background-color: #f5f5f5; padding: 20px; margin: 10px 0; border-radius: 5px;">
+                <p>نعم، نرحب بزيارتك لكلبك في أوقات الزيارة المحددة: يومياً من ٤ عصراً حتى ٦ مساءً. نفضل إبلاغنا مسبقاً لتنظيم الزيارة. للزيارات خارج هذه الأوقات، يرجى التنسيق مع إدارة الفندق.</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- قسم الحزم المخصصة -->
+        <section>
+            <h2>📦 حزم مخصصة للإقامات الطويلة</h2>
+            <p>نقدم حزم مخصصة للإقامات الطويلة أو للكلاب ذات المتطلبات الإضافية. يمكن للعملاء الاتصال بنا لمناقشة احتياجاتهم الخاصة وتصميم باقة تناسب كلبهم تماماً.</p>
+            <p><strong>للاستفسار عن الحزم المخصصة:</strong> اتصل بنا على +852 2345 6789 أو راسلنا على custom@lovinghomes.hk</p>
+        </section>
+
+        <hr>
+
+        <!-- قسم الاتصال السريع -->
+        <section>
+            <h2>لم تجد إجابة لسؤالك؟</h2>
+            <p>تواصل معنا مباشرة وسنرد عليك في أقرب وقت</p>
+            <ul>
+                <li>📞 هاتف: +852 2345 6789</li>
+                <li>📧 بريد إلكتروني: info@lovinghomes.hk</li>
+                <li>💬 واتساب: +852 9876 5432</li>
+                <li>📍 العنوان: منطقة الكلاب السعيدة، هونج كونج</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <table width="100%" cellpadding="10">
+            <tr>
+                <td width="33%">
+        
+                </td>
+                <td width="33%">
+
+                <td width="33%">
+                    <h4>معلومات الاتصال</h4>
+                    <p>📍 هونج كونج - منطقة الكلاب السعيدة</p>
+                    <p>📞 +852 2345 6789</p>
+                    <p>✉️ info@lovinghomes.hk</p>
+                    <p>🕒 نعمل ٢٤ ساعة</p>
+                </td>
+            </tr>
+        </table>
+        <hr>
+        <p align="center">© ٢٠٢٦ جميع الحقوق محفوظة. لوفينق هومز للكلاب - هونج كونج</p>
+        <p align="center">تصميم وتطوير: لوفينق هومز لتكنولوجيا المعلومات</p>
+    </footer>
+
+    <!-- جافاسكربت للتحكم في إظهار وإخفاء الإجابات -->
+    <script>
+        function showAnswer(id) {
+            document.getElementById('answer' + id).style.display = 'block';
+        }
+        
+        function hideAnswer(id) {
+            document.getElementById('answer' + id).style.display = 'none';
+        }
+    </script>
+<script src="script.js"></script>
+
+</body>
+</html>
